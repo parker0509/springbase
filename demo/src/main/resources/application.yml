@@ -1,0 +1,15 @@
+spring:
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+  src
+  main
+  java
+  resources
+  application.yml
+  webapp
+  WEB-INF
+  views
+  home.jsp
+  test
