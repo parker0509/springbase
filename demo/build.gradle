@@ -29,11 +29,22 @@ dependencies {
 	// JSP를 사용하기 위한 Tomcat 내장 Jasper 엔진
 	implementation 'org.apache.tomcat.embed:tomcat-embed-jasper'
 	// WAR 배포 시 필요. JAR 배포 시에는 없어도 무방함
-	compileOnly 'org.springframework.boot:spring-boot-starter-tomcat'
+	implementation 'org.springframework.boot:spring-boot-starter-tomcat'
 }
 
 
 
 tasks.named('test') {
 	useJUnitPlatform()
+}
+tasks.withType(JavaCompile) {
+	options.warnings = false
+}
+
+sourceSets {
+	main {
+		resources {
+			srcDir 'src/main/webapp'
+		}
+	}
 }
